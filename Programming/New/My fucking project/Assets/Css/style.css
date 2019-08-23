@@ -1,0 +1,97 @@
+header {
+	padding-top: 20px;
+	padding-bottom: 20px;
+
+}
+.container {
+	width: 1180px;
+	margin-left:auto;
+	margin-right: auto;
+
+}
+.container-fluid {
+	display: block;
+
+}
+.logo-parent {
+     display: inline-block;
+     vertical-align: middle;
+     width: 100px;
+     height: 55px;
+
+}
+.logo-parent img {
+	width: 100px;
+
+}
+.header-nav {
+	display: inline-block;
+	vertical-align: middle;
+	margin-left: 100px;
+
+}
+.nav-list {
+	display: inline-block;
+	vertical-align: middle;
+	padding-left: 15px;
+	padding-right: 15px;
+
+}
+.social-icon {
+	background: red;
+	width: 305px;
+	height: 100%;
+
+}
+
+.banner-container {
+	
+	background-color: #EDDA78;
+	margin-top: 40px;
+	padding: 40px;
+	width: 100%;
+	border: 4px;
+	border-style: dashed;
+	border-color: #14191A;
+	
+}
+
+.banner {
+	height: 400px;
+	display: block;
+	
+
+}
+.guns {
+	position: absolute;
+	width: 200px ;
+	height: 200px;
+	left: 950px;
+	top: 110px;
+}
+/* videos block styles */
+.blue-box {
+	display: block;
+	background-color: rgb(54,62,151);
+	
+	
+}
+.blue-box h1 {
+	padding: 30px 0px;
+	text-transform: uppercase;
+}
+.blue-box h1 a{
+	text-transform: lowercase;
+	margin-left: 10px;
+	float: left;
+}
+.blue-box .videos-parent .part-video {
+	width: 570px;
+	height: 320px;
+	background-color: #F2F2F2;
+	float: right;
+
+}
+
+
+/* videos block styles */

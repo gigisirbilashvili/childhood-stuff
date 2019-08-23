@@ -1,0 +1,35 @@
+body {
+font-family: Verdana,Arial,Geneva,Arial black;	
+font-weight: ligher;	
+	
+	
+	
+}
+h1 {
+text-align: center;
+background-color: #C6381C;
+color: #DC30CB;
+font-size: 25px;
+border-bottom: 5px solid black;
+width: 300px;
+
+}
+.green {
+background-color: #D575B5;
+color: #E229A4;
+border-bottom: 3px solid black;
+width: 100px;
+height: 20px;
+	
+		
+}
+.blue {
+background-color: #262972;
+color: #884BB0;
+border-bottom: 3px solid black;
+width: 100px;
+height: 20px;
+	
+	
+	
+}

@@ -1,0 +1,20 @@
+{
+  "manifest_version": 2,
+
+  "name": "Steam buyers!",
+  "description": "There are all trusted Steam buyers!!",
+  "version": "1.0",
+
+
+
+  "browser_action": {
+    "default_icon": "search.png",
+    "default_popup": "popup.html"
+
+  },
+  "permissions": [
+    "activeTab",
+    "storage"
+  ]
+
+}

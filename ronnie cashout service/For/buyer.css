@@ -1,0 +1,354 @@
+html, body {
+	margin: 0;
+	width: 100%;
+	height: 100%;
+	font-family: arial;
+}
+
+.bg {
+	width: 100%;
+	height: 700px;
+	background: url('buyerimg/buyers.jpg');
+	background-attachment: fixed;
+	background-size: cover;
+	background-position: top;
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+}
+header {
+	
+	height: 55px;
+	
+}
+ul {
+	padding: 0;
+	display: flex;
+	background-color: #484848;
+	margin-top: 0;
+
+}
+ul li {
+	list-style: none;
+	padding: 20px 20px;
+}
+ul li a {
+	text-decoration: none;
+	text-transform: uppercase;
+	font-size: 16px;
+	color: white;
+	position: relative;
+	padding: 5px;
+
+
+}
+ul li a:hover {
+	color: #ff0;
+
+}
+ul li a span:first-child:before {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 8px;
+	height: 8px;
+	background: transparent;
+	border-top: 2px solid #ff0;
+	border-left: 2px solid #ff0;
+	transition: .2s;
+	opacity: 0;
+
+}
+
+ul li a span:first-child:after {
+	content: '';
+	position: absolute;
+	top: 0;
+	right: 0;
+	width: 8px;
+	height: 8px;
+	background: transparent;
+	border-top: 2px solid #ff0;
+	border-right: 2px solid #ff0;
+	transition: .2s;
+	opacity: 0;
+	
+}
+ul li a span:last-child:before {
+	content: '';
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 8px;
+	height: 8px;
+	background: transparent;
+	border-bottom: 2px solid #ff0;
+	border-left: 2px solid #ff0;
+	transition: .2s;
+	opacity: 0;
+
+}
+ul li a span:last-child:after {
+	content: '';
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	width: 8px;
+	height: 8px;
+	background: transparent;
+	border-bottom: 2px solid #ff0;
+	border-right: 2px solid #ff0;
+	transition: .2s;
+	opacity: 0;
+	
+}
+ul li a:hover span:first-child:before {
+	top: -10px;
+	left: -10px;
+	opacity: 1;
+
+}
+ul li a:hover span:first-child:after {
+	top: -10px;
+	right: -10px;
+	opacity: 1;
+}
+ul li a:hover span:last-child:before {
+	bottom: -10px;
+	left: -10px;
+	opacity: 1;
+
+}
+ul li a:hover span:last-child:after {
+	bottom: -10px;
+	right: -10px;
+	opacity: 1;
+}
+/* footer */
+.div-footer {
+	background-color: #f89e26;
+	
+
+	
+}
+
+
+.rights {
+	padding: 2px;
+	color: white;
+	font-family: sans-serif;
+	
+	
+}
+.created {
+	color: white;
+	padding-left: 1150px;
+	font-family: arial black;
+	
+
+}
+/* Section */
+.warning-logo {
+    width: 200px;
+    height: 200px;
+    margin-left: 520px;
+}
+.warning-txt1 {
+    font-family: 'Encode Sans Expanded', sans-serif;
+    margin-left: 520px;
+}
+.warning-txt2 {
+	font-family: 'Nunito', sans-serif;
+	margin-left: 400px;
+}
+/* first buyer */
+article {
+	display: inline-block;
+}
+.buyer1 {
+	background-color: #ece9e9;
+	width: 300px;
+	height: 500px;
+	margin-left: 20px;
+	margin-top: 50px;
+	margin-bottom: 20px;
+	
+}
+.ronnie-steam-logo {
+	width: 50px;
+	height: 50px;
+	padding-left: 245px;
+}
+.paypal-logo {
+	width: 100px;
+	height: 60px;
+	padding-left: 190px;
+
+
+}
+.buyer-ronnie {
+	padding: 20px 0px 0px 50px;
+}
+.ronnie-txt {
+	padding: 0px 0px 0px 80px;
+}
+.ronnie-abt {
+	font-family: 'PT Sans', sans-serif;
+	font-size: 17px;
+	padding-left: 30px;
+
+}
+/* second buyer */
+
+.buyer2 {
+	background-color: #ece9e9;
+	width: 300px;
+	height: 500px;
+	margin-left: 20px;
+	margin-top: 50px;
+	margin-bottom: 20px;
+	
+}
+.buyer-anon {
+	padding: 20px 0px 0px 60px;
+	width: 184px;
+	height: 174px;
+}
+.anon-txt {
+	padding: 0px 0px 0px 120px;
+}
+.anon-abt {
+	font-family: 'PT Sans', sans-serif;
+	font-size: 17px;
+	padding-left: 30px;
+	padding-right: 30px;
+
+}
+/* buyer 3 */
+.buyer3 {
+	background-color: #ece9e9;
+	width: 300px;
+	height: 500px;
+	margin-left: 20px;
+	margin-top: 50px;
+	margin-bottom: 20px;
+	display: ;
+}
+.buyer-anon2 {
+	padding: 20px 0px 0px 60px;
+	width: 184px;
+	height: 174px;
+}
+.anon2-txt {
+	padding: 0px 0px 0px 120px;
+}
+.anon2-abt {
+	font-family: 'PT Sans', sans-serif;
+	font-size: 17px;
+	padding-left: 30px;
+	padding-right: 30px;
+
+}
+/* buyer 4 */
+.buyer4 {
+	background-color: #ece9e9;
+	width: 300px;
+	height: 500px;
+	margin-left: 20px;
+	margin-top: 50px;
+	margin-bottom: 20px;
+	
+}
+.buyer-anon3 {
+	padding: 20px 0px 0px 60px;
+	width: 184px;
+	height: 174px;
+}
+.anon3-txt {
+	padding: 0px 0px 0px 120px;
+}
+.anon3-abt {
+	font-family: 'PT Sans', sans-serif;
+	font-size: 17px;
+	padding-left: 30px;
+	padding-right: 30px;
+
+}
+/* footer */
+
+.div-footer {
+	background-color: #f89e26;
+	
+}
+.rights {
+	padding: 20px;
+	color: white;
+	font-family: sans-serif;
+	
+	
+}
+.text-media {
+	display: none;
+}
+
+
+
+
+
+
+
+@media (max-width: 1240px) {
+	.bg {
+		width: 1240px;
+	}
+	header {
+		width: 1240px;
+	}
+	.div-footer {
+		width: 1240px;
+	}
+	
+}
+@media (max-width: 986px) {
+	.buyer2 {
+		display: none;
+	}
+	.buyer-anon {
+		display: none;
+	}
+    .anon-txt {
+   	    display: none;
+    
+    }
+    .anon-abt {
+    	display: none;
+    }
+
+
+}
+@media (max-width: 810px) {
+	.bg {
+		display: none;
+	}
+	.text-media {
+		display: flex;
+		font-family: 'PT Sans', sans-serif;
+		font-size: 50px;
+		margin-left: 500px;
+	}
+}
+@media (max-width: 752px) {
+	.text-media {
+		margin-left: 20px;
+	}
+	.warning-logo {
+		margin-left: 20px;
+
+	}
+	.warning-txt1 {
+		margin-left: 20px;
+	}
+	.warning-txt2 {
+		margin-left: 20px;
+	}
+}

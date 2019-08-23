@@ -1,0 +1,1 @@
+pt>  document.getElementById("copyText").innerHTML  = document.getElementById("caption") .innerHTML + "ეს საინტერესოა" 

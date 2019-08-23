@@ -1,0 +1,85 @@
+body{
+	background-color:#bdd4f9;
+	
+}
+
+.container {
+    position: relative;
+    width: 230px;
+	
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  text-align: center;
+}
+
+.image {
+  opacity: 1;
+  display: block;
+  width: 300;
+  height: 300;
+  transition: .5s ease;
+  backface-visibility: hidden;
+  
+  
+}
+
+.middle {
+  transition: .5s ease;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%)
+}
+
+.container:hover .image {
+  opacity: 0.3;
+}
+
+.container:hover .middle {
+  opacity: 1;
+}
+
+.text {
+  background-color: blue;
+  color: white;
+  font-size: 16px;
+  padding: 16px 32px;
+  
+  
+  
+}
+h2 {
+   font-family: verdana;
+   width
+ 
+}
+h2:after {
+	display:block;
+	box-shadow: 0px 2px 120px
+	rgba(223,105,78,85),0 2px 120px
+	rgba(0,0,0.65);
+	position: absolute;
+	bottom: 0;
+	left: 10%;
+	z-index: -1;
+}
+.button {
+    background-color: #4CAF50; /* Green */
+    border: none;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+.button:hover {
+	opacity: 0.5;
+}
+.poto {
+	width: 300px;
+	height: 300px;
+}

@@ -1,0 +1,21 @@
+cursor preopery values
+default 
+inherit
+auto
+URL
+crosshair
+pointer
+move
+text
+help
+hand
+no-drop
+alias
+progress
+wait
+grab
+grabbing
+copy 
+cell 
+spinning
+none

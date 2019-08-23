@@ -1,0 +1,2 @@
+Bootstrapper.bindImmediate(function(){var Bootstrapper=window["Bootstrapper"];var ensightenOptions=Bootstrapper.ensightenOptions;var isBaseTagReady=Bootstrapper.propertyWatcher.create(function(){return window._gabt});isBaseTagReady.change=function(props,isReady){if(isReady){var ga=window.ga;if(!ga)console.error("analytics.js is undefined.");window.dataLayer.pageType="8ball";window.dataLayer.application="8ball";ga("PayPal.send","pageview",{"dimension10":window.dataLayer.application,"contentGroup1":window.dataLayer.pageType})}}},
+2124791,475224);

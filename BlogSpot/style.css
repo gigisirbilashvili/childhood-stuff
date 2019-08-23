@@ -1,0 +1,155 @@
+html, body {
+	margin: 0;
+	width: 100%;
+	height: 100%;
+
+
+}
+.background {
+	height: 100%;
+	width: 100%;
+	background:
+     linear-gradient(
+     rgba(47, 46, 47, 0.48),
+     rgba(214, 202, 167, 0.43)
+     ),
+	 url('img/background.jpg');
+	background-size: cover;
+	background-repeat: no-repeat;
+	position: absolute;
+	z-index: -1;
+	
+}
+ul {
+	position: absolute;
+	z-index: 1;
+	list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+    width: 445px;
+    margin-left: 30%;
+
+	
+}
+li a {
+	display: block;
+	color: white;
+    text-align: center;
+    padding: 14px 23px;
+    text-decoration: none;
+
+}
+li {
+	float: left;
+	
+	font-family: "BPG Arial Caps", sans-serif;
+}
+li a:hover {
+	background-color: #b97abb;
+}
+/* ტექსტი 1 */
+.text1 {
+	position: absolute;
+	left: 50px;
+	top: 680px;
+    background-color: #4e4e4ebd;
+    width: 350px;
+    height: 350px;
+    display: inline-block;
+    margin-bottom: 20px;
+    
+
+}
+.kitxva1 {
+	font-family: "BPG Arial Caps", sans-serif;
+	padding-left: 20px;
+	color: white;
+}
+.pasuxi1 {
+	font-family: "BPG Arial Caps", sans-serif;
+	padding-left: 20px;
+	padding-right: 20px;
+}
+.span1 {
+	color: yellow;
+}
+
+/* ტექსტი 2*/
+.text2 {
+
+	position: absolute;
+	left: 430px;
+	top: 680px;
+    background-color: #4e4e4ebd;
+    width: 350px;
+    height: 200px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+.kitxva2 {
+	font-family: "BPG Arial Caps", sans-serif;
+	padding-left: 20px;
+	color: white;
+}
+.pasuxi2 {
+	font-family: "BPG Arial Caps", sans-serif;
+	padding-left: 20px;
+	padding-right: 20px;
+}
+/* ტექსტი 3 */
+.text3 {
+
+	position: absolute;
+	left: 430px;
+	top: 680px;
+    background-color: #4e4e4ebd;
+    width: 350px;
+    height: 200px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+.kitxva3 {
+	font-family: "BPG Arial Caps", sans-serif;
+	padding-left: 20px;
+	color: white;
+}
+.pasuxi3 {
+	font-family: "BPG Arial Caps", sans-serif;
+	padding-left: 20px;
+	padding-right: 20px;
+}
+
+/* test 444444 */
+.text4 {
+
+	position: absolute;
+	left: 820px;
+	top: 680px;
+    background-color: #4e4e4ebd;
+    width: 500px;
+    height: 350px;
+    display: inline-block;
+    margin-bottom: 20px;
+ }
+.kitxva4 {
+	font-family: "BPG Arial Caps", sans-serif;
+	padding-left: 20px;
+	color: white;
+
+}
+
+
+/* social networking */
+.fb {
+	width: 100px;
+	height: 100px;
+	position: absolute;
+	top: 90px;
+	
+}
+
+
+
+

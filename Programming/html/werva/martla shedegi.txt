@@ -1,0 +1,18 @@
+<html>
+<head>
+ <title>შედეგი</title>
+<meta charset="utf-8" />
+</head>
+<body>
+<p>hello world</p>
+
+<a href="httpls://www.youtube.com" target="_blank">sent skin</a>
+
+<link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" />
+
+
+
+
+
+</body>
+</html>

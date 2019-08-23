@@ -1,0 +1,78 @@
+html, body 
+{
+	margin: 0;
+	width: 100%;
+	height: 100%;
+	font-family: 'Bowlby One SC', cursive;
+}
+.background {
+	background:
+	  linear-gradient(rgba(0, 0, 0, 0.74),rgb(0, 0, 0)),
+	   url('img/csgo-background.jpg');
+	   
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-attachment: scroll;
+	width: 100%;
+	height: 100%;
+    
+}
+.logo {
+	width: 250px;
+	height: 220px;
+	position: absolute;
+	z-index: 1;
+	left: 50px;
+	
+
+
+}
+nav {
+
+    
+}
+ul {
+	margin-left: 300px;
+	margin-top: 30px;
+
+}
+li {
+	display: inline-block;
+	background-color: red;
+	padding-left: 10px;
+	padding-right: 10px;
+}
+a {
+	text-decoration: none;
+	color: white;
+}
+header {
+	position: absolute;
+	background-color: black;
+	width: 100%;
+	height: 70px
+
+}
+#line 
+{
+	width: 72px;
+	height: 3px;
+	background-color: #fff;
+}
+#faq:hover ~ #line {
+
+}
+
+.sign-in {
+	border-style: none;
+	width: 200px;
+	height: 30px;  
+    font-size: 25px;
+    position: absolute;
+    top: 30px;
+    right: 20px;
+    background: linear-gradient(rgb(255, 106, 0), rgb(255, 157, 10));
+    font-family: sans-serif;
+	
+}
